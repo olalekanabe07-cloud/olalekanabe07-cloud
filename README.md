@@ -113,7 +113,11 @@ My research environment combines local computing resources and cloud infrastruct
 
 - Bachelor's Degree
 - Google AI Professional Certificate
-- Technical Support Fundamentals — Google / Coursera
+- Google IT Support Professional Certificate
+- Google Cybersecurity Professional Certificate
+- AMD ROCm Certified Associate - AMD Developer
+- Microsoft Azure Essentials - Microsoft Press
+- Build Agents with OpenClaw
 - Continuing professional development in cloud computing, cybersecurity, AI engineering and networking
 
 ## 🤝 Open-Source Commitment
