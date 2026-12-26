@@ -126,9 +126,12 @@ I welcome opportunities to collaborate with developers, researchers, founders an
 
 ## 📈 GitHub Activity
 
-![GitHub Activity](https://github-readme-stats.vercel.app/api?username=olalekanabe07-cloud&show_icons=true&theme=tokyonight&hide_border=true)
+Actively developing software, maintaining repositories,
+researching AI infrastructure, and contributing to
+open-source initiatives.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=olalekanabe07-cloud&layout=compact&theme=tokyonight&hide_border=true)
+My development activity and public contributions are
+available in the GitHub contribution graph below.
 
 ## 🌍 Connect With Me
 
